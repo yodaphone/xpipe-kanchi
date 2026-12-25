@@ -1,0 +1,12 @@
+{
+  "hideVaultEntryNames" : false,
+  "dontAutomaticallyStartVmSshServer" : false,
+  "dontAcceptNewHostKeys" : false,
+  "backgroundSessionInactivityTimeout" : null,
+  "iconSources" : [ ],
+  "identityModes" : [ ],
+  "alwaysConfirmElevation" : false,
+  "dontCachePasswords" : false,
+  "syncMode" : "instant",
+  "encryptAllVaultData" : false
+}
