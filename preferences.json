@@ -3,7 +3,11 @@
   "dontAutomaticallyStartVmSshServer" : false,
   "dontAcceptNewHostKeys" : false,
   "backgroundSessionInactivityTimeout" : null,
-  "iconSources" : [ ],
+  "iconSources" : [ {
+    "type" : "git",
+    "id" : "main",
+    "remote" : "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main"
+  } ],
   "identityModes" : [ ],
   "alwaysConfirmElevation" : false,
   "dontCachePasswords" : false,
