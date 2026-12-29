@@ -5,8 +5,8 @@
   "backgroundSessionInactivityTimeout" : null,
   "iconSources" : [ {
     "type" : "git",
-    "id" : "main",
-    "remote" : "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main"
+    "id" : "dashboard-icons",
+    "remote" : "https://github.com/homarr-labs/dashboard-icons.git"
   } ],
   "identityModes" : [ ],
   "alwaysConfirmElevation" : false,
