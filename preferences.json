@@ -5,8 +5,8 @@
   "backgroundSessionInactivityTimeout" : null,
   "iconSources" : [ {
     "type" : "directory",
-    "id" : "c2c4c553-2c65-4a5d-9590-f025134b2cb9",
-    "path" : "C:\\Users\\nrame\\XPipe-Custom-Icons"
+    "id" : "902c5c07-5ebd-43b0-acfa-2d8cbe2b0a64",
+    "path" : "D:\\Users\\nrame\\XPipe-Custom-Icons"
   } ],
   "identityModes" : [ ],
   "alwaysConfirmElevation" : false,
