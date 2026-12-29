@@ -3,11 +3,7 @@
   "dontAutomaticallyStartVmSshServer" : false,
   "dontAcceptNewHostKeys" : false,
   "backgroundSessionInactivityTimeout" : null,
-  "iconSources" : [ {
-    "type" : "directory",
-    "id" : "05d5dad7-f6a1-4d9c-a8c9-a91a5f7e87ee",
-    "path" : "C:\\Users\\nrame\\DashboardIcons\\svg"
-  } ],
+  "iconSources" : [ ],
   "identityModes" : [ ],
   "alwaysConfirmElevation" : false,
   "dontCachePasswords" : false,
