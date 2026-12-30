@@ -1,0 +1,18 @@
+{
+  "uuid" : "69aa5040-28dc-451e-b4ff-1192ce5e1e3c",
+  "name" : "Synced",
+  "parentUuid" : "23a5565d-b343-4ab2-abf4-48a5d12dda22",
+  "config" : {
+    "color" : null,
+    "confirmAllConfigurationChanges" : null,
+    "confirmAllModifications" : null,
+    "defaultGatewayStore" : null,
+    "defaultIdentityStore" : null,
+    "disableAgentInteraction" : null,
+    "dontAllowScripts" : null,
+    "sync" : true
+  },
+  "icon" : null,
+  "orderIndex" : 15.0,
+  "created" : "2026-12-25T23:08:50.523185300Z"
+}
