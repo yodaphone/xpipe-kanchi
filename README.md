@@ -15,8 +15,8 @@ You can sync with this repository in all XPipe application instances the same wa
 
 **All identities / Synced**
 
+- [**kanhi root**](stores/c2eb98d5-6dee-452d-ab5f-f1b1bb9ce7cc)
 - [**ramesh**](stores/51544d42-f020-4535-9888-c5dedd0874d6)
-- [**ramesh (Copy)**](stores/c2eb98d5-6dee-452d-ab5f-f1b1bb9ce7cc)
 
 
 
